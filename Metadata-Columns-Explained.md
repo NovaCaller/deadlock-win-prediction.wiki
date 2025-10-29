@@ -4,4 +4,10 @@ match_id | start_time | winning_team | duration_s | match_outcome | match_mode |
 
 MatchID : Unique technical  ID 
 objectives.team_objective :  contains the code names in sorted order for objectives in the game
--> BarackBoss : Base Guardians
+
+-> Tier1Lane3 : Guardians (Tier1)
+-> Tier2Lane3 : Walker (Tier2)
+-> BarackBoss : Base Guardians (Tier3)
+-> TitanShieldGenerator : Shrines (Tier4)
+-> Titan : Stage 1 Patron (Tier5)
+-> Core : Stage 2 Patron (Tier6)
